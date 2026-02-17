@@ -88,6 +88,12 @@ marking-MothRhinoBeetle-rhinobeetle3 = Wings
 # marking-FadingStars-fadingstars2 = Middling
 # marking-FadingStars-fadingstars3 = Darkest
 
+# TheDen: Added (Glowing) below
+marking-FadingStars = Fading Starlight (Glowing)
+marking-FadingStars-fadingstars1 = Brightest
+marking-FadingStars-fadingstars2 = Middling
+marking-FadingStars-fadingstars3 = Darkest
+
 # vox
 marking-VoxCocktail = Cocktail
 marking-VoxCocktail-voxcocktail1 = Feathers
@@ -165,7 +171,7 @@ marking-VoxTailBalled-voxtailballed = Thrasher
 marking-VoxTailSplit = Twinned
 marking-VoxTailSplit-voxtailsplit = Twinned
 
-#chitinid
+# chitinid
 marking-ChitinidBeetleHorn1 = Beetle Horn (Pronged)
 marking-ChitinidBeetleHorn1-chitinidbeetlehorn1 = Beetle Horn (Lance)
 marking-ChitinidBeetleHorn2 = Beetle Horn (Lance)
