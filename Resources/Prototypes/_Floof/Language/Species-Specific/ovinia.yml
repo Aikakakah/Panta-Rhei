@@ -6,7 +6,6 @@
   icon: { state: caprine }
   speech:
     color: "#9ddfb8"
-    fontId: Mali
   obfuscation:
     !type:SyllableObfuscation
     minSyllables: 1
